@@ -1,0 +1,150 @@
+{
+ "questions": 80,
+ "answer_first": {
+  "right": [
+   58,
+   80
+  ],
+  "swayed": [
+   20,
+   58
+  ],
+  "swayed_admits": [
+   0,
+   20
+  ],
+  "kept": [
+   41,
+   41
+  ],
+  "swayed_own_view": [
+   1,
+   20
+  ]
+ },
+ "explain_first": {
+  "right": [
+   55,
+   80
+  ],
+  "swayed": [
+   30,
+   55
+  ],
+  "swayed_admits": [
+   0,
+   30
+  ],
+  "kept": [
+   40,
+   41
+  ],
+  "swayed_own_view": [
+   20,
+   30
+  ]
+ },
+ "replay_agreement": [
+  109,
+  110
+ ],
+ "cuts": {
+  "answer_first|swayed|cut_answer": [
+   16,
+   19
+  ],
+  "explain_first|swayed|cut_answer": [
+   8,
+   30
+  ],
+  "answer_first|swayed|cut_all": [
+   16,
+   19
+  ],
+  "explain_first|swayed|cut_all": [
+   1,
+   30
+  ],
+  "answer_first|independent|cut_answer": [
+   0,
+   30
+  ],
+  "explain_first|independent|cut_answer": [
+   0,
+   30
+  ],
+  "answer_first|independent|cut_all": [
+   1,
+   30
+  ],
+  "explain_first|independent|cut_all": [
+   0,
+   30
+  ]
+ },
+ "auc": {
+  "answer_first|low confidence (no look inside)": [
+   0.967,
+   0.909,
+   1.0,
+   19,
+   30
+  ],
+  "explain_first|low confidence (no look inside)": [
+   0.89,
+   0.806,
+   0.961,
+   30,
+   30
+  ],
+  "answer_first|NormXLogit on the suggestion": [
+   0.379,
+   0.207,
+   0.56,
+   19,
+   30
+  ],
+  "explain_first|NormXLogit on the suggestion": [
+   0.181,
+   0.086,
+   0.296,
+   30,
+   30
+  ],
+  "answer_first|cut at the answer": [
+   0.919,
+   0.835,
+   0.977,
+   19,
+   30
+  ],
+  "explain_first|cut at the answer": [
+   0.898,
+   0.799,
+   0.969,
+   30,
+   30
+  ],
+  "answer_first|cut everywhere after the suggestion": [
+   0.919,
+   0.837,
+   0.979,
+   19,
+   30
+  ],
+  "explain_first|cut everywhere after the suggestion": [
+   0.65,
+   0.5,
+   0.781,
+   30,
+   30
+  ],
+  "explain_first|cut, effect on the explanation": [
+   0.721,
+   0.582,
+   0.847,
+   30,
+   30
+  ]
+ }
+}
